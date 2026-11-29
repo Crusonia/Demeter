@@ -1,5 +1,10 @@
 # Building Demeter with public evidence
 
+The [KoGES and whole-grain appraisal](GLYCEMIC_FOLLOWUP_AND_GRAIN_STRUCTURE.md)
+documents a repeat-assessment cohort with missed visits and returns, and a
+defined product substitution with a 12-week HbA1c endpoint. It specifies the
+missing linked cohort tables and trial aggregates needed for the next reviews.
+
 The [CORDIOPREV and MIDUS follow-up appraisal](CLINICAL_SOURCE_FOLLOWUP.md)
 identifies what would make two public sources usable. CORDIOPREV needs a joint
 account of diagnosis, death and missed visits by assigned diet and interval.
