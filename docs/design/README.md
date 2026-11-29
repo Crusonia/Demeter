@@ -22,6 +22,10 @@ details the source, measurement, timing, likelihood and evaluation requirements
 for I-01/I-05/I-07/I-11/I-12 and F-04/F-08. It feeds design; it does not implement
 a clinical observation model or activate a parameter.
 
+The [KoGES and whole-grain appraisal](../GLYCEMIC_FOLLOWUP_AND_GRAIN_STRUCTURE.md)
+adds source-specific requirements for visit return, diagnosis-dependent testing,
+assay changes and the measured short-term response to a food substitution.
+
 The [NHANES III repeat-FPG design](08_NHANES_III_REPEAT_OBSERVATIONS.md)
 preserves the proposal for an observed-label falsification test, source fields,
 intake choices and privacy requirements. The subsequent
